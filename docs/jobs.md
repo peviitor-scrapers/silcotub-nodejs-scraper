@@ -7,14 +7,14 @@
 | CIF | 15117182 |
 | Brand | Silcotub |
 | Status | activ |
-| Location | Zalau |
+| Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-11-29 |
+| Last Scraped | 2026-11-30 |
 
-## Current Job Listings (9)
+## Current Job Listings (10)
 
-_Generated: 2026-11-29T14:56:55.294Z_
+_Generated: 2026-11-30T18:11:00.358Z_
 
 ### Business Coord. Senior Analyst-Dips 1
 
@@ -72,5 +72,11 @@ _Generated: 2026-11-29T14:56:55.294Z_
 ### MANAGER
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393505](https://mediere.anofm.ro/app/module/mediere/job/3393505)
+- **Location:** ZALAU
+- **Status:** scraped
+
+### SEF SERVICIU
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393491](https://mediere.anofm.ro/app/module/mediere/job/3393491)
 - **Location:** ZALAU
 - **Status:** scraped
