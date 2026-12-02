@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-11-30 |
+| Last Scraped | 2026-12-02 |
 
-## Current Job Listings (10)
+## Current Job Listings (8)
 
-_Generated: 2026-11-30T18:11:00.358Z_
+_Generated: 2026-12-02T01:01:12.234Z_
 
 ### Business Coord. Senior Analyst-Dips 1
 
@@ -37,24 +37,11 @@ _Generated: 2026-11-30T18:11:00.358Z_
 - **Location:** Zalau
 - **Status:** scraped
 
-### Junior Engineer - Global Trainee Program
-
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/](https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/)
-- **Work Mode:** on-site
-- **Location:** Zalau
-- **Status:** scraped
-
 ### IT SAP Applications Support Analyst
 
 - **URL:** [https://recruitment.tenaris.com/job/Zalau-IT-SAP-Applications-Support-Analyst-Sala/1439438800/](https://recruitment.tenaris.com/job/Zalau-IT-SAP-Applications-Support-Analyst-Sala/1439438800/)
 - **Work Mode:** on-site
 - **Location:** Zalau
-- **Status:** scraped
-
-### MANAGER
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3428898](https://mediere.anofm.ro/app/module/mediere/job/3428898)
-- **Location:** ZALAU
 - **Status:** scraped
 
 ### SPECIALIST MENTENANTA MECANICA ECHIPAMENTE INDUSTRIALE
