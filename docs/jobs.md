@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-02 |
+| Last Scraped | 2026-12-03 |
 
-## Current Job Listings (8)
+## Current Job Listings (6)
 
-_Generated: 2026-12-02T01:01:12.234Z_
+_Generated: 2026-12-03T06:06:15.972Z_
 
 ### Business Coord. Senior Analyst-Dips 1
 
@@ -50,20 +50,8 @@ _Generated: 2026-12-02T01:01:12.234Z_
 - **Location:** ZALAU
 - **Status:** scraped
 
-### INGINER MENTENANTA SI REPARATII
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393512](https://mediere.anofm.ro/app/module/mediere/job/3393512)
-- **Location:** ZALAU
-- **Status:** scraped
-
 ### MANAGER
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393505](https://mediere.anofm.ro/app/module/mediere/job/3393505)
-- **Location:** ZALAU
-- **Status:** scraped
-
-### SEF SERVICIU
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393491](https://mediere.anofm.ro/app/module/mediere/job/3393491)
 - **Location:** ZALAU
 - **Status:** scraped
