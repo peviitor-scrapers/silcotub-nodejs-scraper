@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
-## Current Job Listings (9)
+## Current Job Listings (8)
 
-_Generated: 2026-12-06T15:07:21.422Z_
+_Generated: 2026-12-07T18:16:41.637Z_
 
 ### Global Trainee: programul care te pregătește să fii lider
 
@@ -47,12 +47,6 @@ _Generated: 2026-12-06T15:07:21.422Z_
 ### MANAGER
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3428898](https://mediere.anofm.ro/app/module/mediere/job/3428898)
-- **Location:** ZALAU
-- **Status:** scraped
-
-### SPECIALIST MENTENANTA MECANICA ECHIPAMENTE INDUSTRIALE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393517](https://mediere.anofm.ro/app/module/mediere/job/3393517)
 - **Location:** ZALAU
 - **Status:** scraped
 
