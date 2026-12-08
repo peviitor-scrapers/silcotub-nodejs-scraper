@@ -10,15 +10,22 @@
 | Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
-## Current Job Listings (8)
+## Current Job Listings (9)
 
-_Generated: 2026-12-07T18:16:41.637Z_
+_Generated: 2026-12-08T17:34:56.982Z_
 
-### Global Trainee: programul care te pregătește să fii lider
+### Economical and Financial Planning Sr. Analyst
 
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Global-Trainee-programul-care-te-preg%C4%83te%C8%99te-s%C4%83-fii-lider-Sala/1024383700/](https://recruitment.tenaris.com/job/Zalau-Global-Trainee-programul-care-te-preg%C4%83te%C8%99te-s%C4%83-fii-lider-Sala/1024383700/)
+- **URL:** [https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/](https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/)
+- **Work Mode:** on-site
+- **Location:** Zalau
+- **Status:** scraped
+
+### Junior Engineer - Global Trainee Program
+
+- **URL:** [https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/](https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/)
 - **Work Mode:** on-site
 - **Location:** Zalau
 - **Status:** scraped
@@ -26,13 +33,6 @@ _Generated: 2026-12-07T18:16:41.637Z_
 ### IT SAP Applications Support Analyst
 
 - **URL:** [https://recruitment.tenaris.com/job/Zalau-IT-SAP-Applications-Support-Analyst-Sala/1439438800/](https://recruitment.tenaris.com/job/Zalau-IT-SAP-Applications-Support-Analyst-Sala/1439438800/)
-- **Work Mode:** on-site
-- **Location:** Zalau
-- **Status:** scraped
-
-### Economical and Financial Planning Sr. Analyst
-
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/](https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/)
 - **Work Mode:** on-site
 - **Location:** Zalau
 - **Status:** scraped
@@ -47,6 +47,12 @@ _Generated: 2026-12-07T18:16:41.637Z_
 ### MANAGER
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3428898](https://mediere.anofm.ro/app/module/mediere/job/3428898)
+- **Location:** ZALAU
+- **Status:** scraped
+
+### SPECIALIST MENTENANTA MECANICA ECHIPAMENTE INDUSTRIALE
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393517](https://mediere.anofm.ro/app/module/mediere/job/3393517)
 - **Location:** ZALAU
 - **Status:** scraped
 
