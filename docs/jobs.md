@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
 ## Current Job Listings (9)
 
-_Generated: 2026-12-08T17:34:56.982Z_
+_Generated: 2026-12-09T19:53:45.351Z_
 
 ### Economical and Financial Planning Sr. Analyst
 
@@ -44,6 +44,12 @@ _Generated: 2026-12-08T17:34:56.982Z_
 - **Location:** Zalau
 - **Status:** scraped
 
+### CONTROLOR CALITATE
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3466883](https://mediere.anofm.ro/app/module/mediere/job/3466883)
+- **Location:** ZALAU
+- **Status:** scraped
+
 ### MANAGER
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3428898](https://mediere.anofm.ro/app/module/mediere/job/3428898)
@@ -53,12 +59,6 @@ _Generated: 2026-12-08T17:34:56.982Z_
 ### SPECIALIST MENTENANTA MECANICA ECHIPAMENTE INDUSTRIALE
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393517](https://mediere.anofm.ro/app/module/mediere/job/3393517)
-- **Location:** ZALAU
-- **Status:** scraped
-
-### INGINER MENTENANTA SI REPARATII
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393512](https://mediere.anofm.ro/app/module/mediere/job/3393512)
 - **Location:** ZALAU
 - **Status:** scraped
 
