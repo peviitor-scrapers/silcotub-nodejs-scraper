@@ -7,25 +7,18 @@
 | CIF | 15117182 |
 | Brand | Silcotub |
 | Status | activ |
-| Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
+| Location | Zalau |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
-## Current Job Listings (9)
+## Current Job Listings (10)
 
-_Generated: 2026-12-09T19:53:45.351Z_
+_Generated: 2026-12-10T21:53:25.941Z_
 
-### Economical and Financial Planning Sr. Analyst
+### Business Coord. Senior Analyst-Dips 1
 
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/](https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/)
-- **Work Mode:** on-site
-- **Location:** Zalau
-- **Status:** scraped
-
-### Junior Engineer - Global Trainee Program
-
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/](https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/)
+- **URL:** [https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/](https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/)
 - **Work Mode:** on-site
 - **Location:** Zalau
 - **Status:** scraped
@@ -37,9 +30,16 @@ _Generated: 2026-12-09T19:53:45.351Z_
 - **Location:** Zalau
 - **Status:** scraped
 
-### Business Coord. Senior Analyst-Dips 1
+### Economical and Financial Planning Sr. Analyst
 
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/](https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/)
+- **URL:** [https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/](https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/)
+- **Work Mode:** on-site
+- **Location:** Zalau
+- **Status:** scraped
+
+### Junior Engineer - Global Trainee Program
+
+- **URL:** [https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/](https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/)
 - **Work Mode:** on-site
 - **Location:** Zalau
 - **Status:** scraped
@@ -59,6 +59,12 @@ _Generated: 2026-12-09T19:53:45.351Z_
 ### SPECIALIST MENTENANTA MECANICA ECHIPAMENTE INDUSTRIALE
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393517](https://mediere.anofm.ro/app/module/mediere/job/3393517)
+- **Location:** ZALAU
+- **Status:** scraped
+
+### INGINER MENTENANTA SI REPARATII
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393512](https://mediere.anofm.ro/app/module/mediere/job/3393512)
 - **Location:** ZALAU
 - **Status:** scraped
 
