@@ -7,25 +7,18 @@
 | CIF | 15117182 |
 | Brand | Silcotub |
 | Status | activ |
-| Location | Zalau |
+| Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
-## Current Job Listings (10)
+## Current Job Listings (9)
 
-_Generated: 2026-12-10T21:53:25.941Z_
+_Generated: 2026-12-11T22:47:21.409Z_
 
 ### Business Coord. Senior Analyst-Dips 1
 
 - **URL:** [https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/](https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/)
-- **Work Mode:** on-site
-- **Location:** Zalau
-- **Status:** scraped
-
-### IT SAP Applications Support Analyst
-
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-IT-SAP-Applications-Support-Analyst-Sala/1439438800/](https://recruitment.tenaris.com/job/Zalau-IT-SAP-Applications-Support-Analyst-Sala/1439438800/)
 - **Work Mode:** on-site
 - **Location:** Zalau
 - **Status:** scraped
