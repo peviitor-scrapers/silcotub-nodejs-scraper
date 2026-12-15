@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-13 |
+| Last Scraped | 2026-12-15 |
 
 ## Current Job Listings (9)
 
-_Generated: 2026-12-13T20:48:58.800Z_
+_Generated: 2026-12-15T00:18:39.962Z_
 
 ### Junior Engineer - Global Trainee Program
 
