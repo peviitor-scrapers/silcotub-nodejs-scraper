@@ -14,18 +14,18 @@
 
 ## Current Job Listings (10)
 
-_Generated: 2026-12-16T01:51:20.469Z_
-
-### Business Coord. Senior Analyst-Dips 1
-
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/](https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/)
-- **Work Mode:** on-site
-- **Location:** Zalau
-- **Status:** scraped
+_Generated: 2026-12-16T16:38:30.956Z_
 
 ### Engineering Specialist
 
 - **URL:** [https://recruitment.tenaris.com/job/Zalau-Engineering-Specialist-Sala/1446767000/](https://recruitment.tenaris.com/job/Zalau-Engineering-Specialist-Sala/1446767000/)
+- **Work Mode:** on-site
+- **Location:** Zalau
+- **Status:** scraped
+
+### Economical and Financial Planning Sr. Analyst
+
+- **URL:** [https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/](https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/)
 - **Work Mode:** on-site
 - **Location:** Zalau
 - **Status:** scraped
@@ -37,9 +37,9 @@ _Generated: 2026-12-16T01:51:20.469Z_
 - **Location:** Zalau
 - **Status:** scraped
 
-### Economical and Financial Planning Sr. Analyst
+### Business Coord. Senior Analyst-Dips 1
 
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/](https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/)
+- **URL:** [https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/](https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/)
 - **Work Mode:** on-site
 - **Location:** Zalau
 - **Status:** scraped
