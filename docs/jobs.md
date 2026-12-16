@@ -10,11 +10,25 @@
 | Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
-## Current Job Listings (9)
+## Current Job Listings (10)
 
-_Generated: 2026-12-15T00:18:39.962Z_
+_Generated: 2026-12-16T01:51:20.469Z_
+
+### Business Coord. Senior Analyst-Dips 1
+
+- **URL:** [https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/](https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/)
+- **Work Mode:** on-site
+- **Location:** Zalau
+- **Status:** scraped
+
+### Engineering Specialist
+
+- **URL:** [https://recruitment.tenaris.com/job/Zalau-Engineering-Specialist-Sala/1446767000/](https://recruitment.tenaris.com/job/Zalau-Engineering-Specialist-Sala/1446767000/)
+- **Work Mode:** on-site
+- **Location:** Zalau
+- **Status:** scraped
 
 ### Junior Engineer - Global Trainee Program
 
@@ -26,13 +40,6 @@ _Generated: 2026-12-15T00:18:39.962Z_
 ### Economical and Financial Planning Sr. Analyst
 
 - **URL:** [https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/](https://recruitment.tenaris.com/job/Zalau-Economical-and-Financial-Planning-Sr_-Analyst-Sala/1439435800/)
-- **Work Mode:** on-site
-- **Location:** Zalau
-- **Status:** scraped
-
-### Business Coord. Senior Analyst-Dips 1
-
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/](https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/)
 - **Work Mode:** on-site
 - **Location:** Zalau
 - **Status:** scraped
