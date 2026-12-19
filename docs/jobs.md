@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
-## Current Job Listings (10)
+## Current Job Listings (9)
 
-_Generated: 2026-12-18T11:54:57.918Z_
+_Generated: 2026-12-19T11:25:24.295Z_
 
 ### Junior Supply Chain Planning
 
@@ -26,13 +26,6 @@ _Generated: 2026-12-18T11:54:57.918Z_
 ### Junior Engineer - Global Trainee Program
 
 - **URL:** [https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/](https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/)
-- **Work Mode:** on-site
-- **Location:** Zalau
-- **Status:** scraped
-
-### Engineering Specialist
-
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Engineering-Specialist-Sala/1446767000/](https://recruitment.tenaris.com/job/Zalau-Engineering-Specialist-Sala/1446767000/)
 - **Work Mode:** on-site
 - **Location:** Zalau
 - **Status:** scraped
