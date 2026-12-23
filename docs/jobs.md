@@ -10,11 +10,18 @@
 | Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
 ## Current Job Listings (9)
 
-_Generated: 2026-12-22T13:23:24.650Z_
+_Generated: 2026-12-23T13:00:31.671Z_
+
+### Business Coord. Senior Analyst-Dips 1
+
+- **URL:** [https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/](https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/)
+- **Work Mode:** on-site
+- **Location:** Zalau
+- **Status:** scraped
 
 ### Junior Supply Chain Planning
 
@@ -26,13 +33,6 @@ _Generated: 2026-12-22T13:23:24.650Z_
 ### Junior Engineer - Global Trainee Program
 
 - **URL:** [https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/](https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/)
-- **Work Mode:** on-site
-- **Location:** Zalau
-- **Status:** scraped
-
-### Business Coord. Senior Analyst-Dips 1
-
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/](https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/)
 - **Work Mode:** on-site
 - **Location:** Zalau
 - **Status:** scraped
