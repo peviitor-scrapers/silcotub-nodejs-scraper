@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-24 |
+| Last Scraped | 2026-12-25 |
 
-## Current Job Listings (9)
+## Current Job Listings (8)
 
-_Generated: 2026-12-24T13:08:22.000Z_
+_Generated: 2026-12-25T12:58:21.266Z_
 
 ### Business Coord. Senior Analyst-Dips 1
 
@@ -23,16 +23,16 @@ _Generated: 2026-12-24T13:08:22.000Z_
 - **Location:** Zalau
 - **Status:** scraped
 
-### Junior Supply Chain Planning
+### Junior Engineer - Global Trainee Program
 
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Junior-Supply-Chain-Planning-Sala/1439435800/](https://recruitment.tenaris.com/job/Zalau-Junior-Supply-Chain-Planning-Sala/1439435800/)
+- **URL:** [https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/](https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/)
 - **Work Mode:** on-site
 - **Location:** Zalau
 - **Status:** scraped
 
-### Junior Engineer - Global Trainee Program
+### Junior Supply Chain Planning
 
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/](https://recruitment.tenaris.com/job/Zalau-Junior-Engineer-Global-Trainee-Program-Sala/1439432200/)
+- **URL:** [https://recruitment.tenaris.com/job/Zalau-Junior-Supply-Chain-Planning-Sala/1439435800/](https://recruitment.tenaris.com/job/Zalau-Junior-Supply-Chain-Planning-Sala/1439435800/)
 - **Work Mode:** on-site
 - **Location:** Zalau
 - **Status:** scraped
@@ -58,12 +58,6 @@ _Generated: 2026-12-24T13:08:22.000Z_
 ### SPECIALIST MENTENANTA MECANICA ECHIPAMENTE INDUSTRIALE
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393517](https://mediere.anofm.ro/app/module/mediere/job/3393517)
-- **Location:** ZALAU
-- **Status:** scraped
-
-### INGINER MENTENANTA SI REPARATII
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393512](https://mediere.anofm.ro/app/module/mediere/job/3393512)
 - **Location:** ZALAU
 - **Status:** scraped
 
