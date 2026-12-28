@@ -7,14 +7,14 @@
 | CIF | 15117182 |
 | Brand | Silcotub |
 | Status | activ |
-| Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
+| Location | Zalau |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-27 |
+| Last Scraped | 2026-12-28 |
 
 ## Current Job Listings (9)
 
-_Generated: 2026-12-27T12:34:28.554Z_
+_Generated: 2026-12-28T15:27:17.826Z_
 
 ### Junior Engineer - Global Trainee Program
 
