@@ -10,25 +10,11 @@
 | Location | JUD. SĂLAJ, MUN. ZALĂU, BLD. MIHAI VITEAZUL, NR.93 |
 | Website | [https://www.tenaris.com](https://www.tenaris.com) |
 | Careers | [https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0](https://recruitment.tenaris.com/search/?q=&locationsearch=Romania&startrow=0) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-01 |
 
-## Current Job Listings (9)
+## Current Job Listings (5)
 
-_Generated: 2026-12-31T13:49:25.804Z_
-
-### Junior Supply Chain Planning
-
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Junior-Supply-Chain-Planning-Sala/1439435800/](https://recruitment.tenaris.com/job/Zalau-Junior-Supply-Chain-Planning-Sala/1439435800/)
-- **Work Mode:** on-site
-- **Location:** Zalau
-- **Status:** scraped
-
-### Business Coord. Senior Analyst-Dips 1
-
-- **URL:** [https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/](https://recruitment.tenaris.com/job/Zalau-Business-Coord_-Senior-Analyst-Dips-1-Sala/1428911200/)
-- **Work Mode:** on-site
-- **Location:** Zalau
-- **Status:** scraped
+_Generated: 2027-01-01T14:25:34.282Z_
 
 ### Junior Engineer - Global Trainee Program
 
@@ -46,18 +32,6 @@ _Generated: 2026-12-31T13:49:25.804Z_
 ### CONTROLOR CALITATE
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3466883](https://mediere.anofm.ro/app/module/mediere/job/3466883)
-- **Location:** ZALAU
-- **Status:** scraped
-
-### MANAGER
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3428898](https://mediere.anofm.ro/app/module/mediere/job/3428898)
-- **Location:** ZALAU
-- **Status:** scraped
-
-### SPECIALIST MENTENANTA MECANICA ECHIPAMENTE INDUSTRIALE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3393517](https://mediere.anofm.ro/app/module/mediere/job/3393517)
 - **Location:** ZALAU
 - **Status:** scraped
 
